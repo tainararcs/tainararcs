@@ -1,10 +1,12 @@
-# Olá, eu sou a Tainara
-
 <div align="center">
-  Hi! I'm Tainara, a graduate in Internet Systems Technology.<br>
-  Interested in Full-Stack Development, Backend Engineering, Automation, AI & NLP, and Information Security.
-</div><br>
 
+  # Hi, I'm Tainara!
+
+  Graduate in Internet Systems Technology, passionate about building software solutions.
+  <br>
+  Exploring Full-Stack Development, Backend Engineering, Automation, Artificial Intelligence, and Information Security.
+</div>
+<br>
 
 <p align="center">
   <img src="https://www.vectorlogo.zone/logos/apache_tomcat/apache_tomcat-icon.svg" width="35" alt="Apache Tomcat"/>
